@@ -1,9 +1,12 @@
 import React from 'react'
-
+import Home from './pages/Home'
+import Navbar from './components/Navbar'
+import AppRouter from './routes/AppRouter'
 const App = () => {
   return (
     <div>
-      <h1>Antorik</h1>
+      <Navbar />
+      <AppRouter />
     </div>
   )
 }
