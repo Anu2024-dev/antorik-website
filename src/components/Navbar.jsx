@@ -94,9 +94,7 @@ const Navbar = () => {
 
                 {/* Notification */}
                 <IconButton sx={{ color: "inherit" }}>
-                    <Badge badgeContent={3} color="error">
-                        <NotificationsOutlinedIcon />
-                    </Badge>
+                    Sign Up
                 </IconButton>
 
                 {/* Profile */}
@@ -104,7 +102,7 @@ const Navbar = () => {
                     onClick={openProfile}
                     sx={{ color: "inherit" }}
                 >
-                    <AccountCircleOutlinedIcon />
+                    Login
                 </IconButton>
 
                 {/* Profile Menu */}
