@@ -6,7 +6,9 @@ const App = () => {
   return (
     <div>
       <Navbar />
-      <AppRouter />
+      <div style={{ paddingTop: '80px' }}>
+        <AppRouter />
+      </div>
     </div>
   )
 }

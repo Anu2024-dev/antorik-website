@@ -1,5 +1,4 @@
 import React from 'react'
-import Navbar from '../components/Navbar.jsx'
 import homeImage from "../assets/images/home1.png";
 const Home = () => {
     return (
